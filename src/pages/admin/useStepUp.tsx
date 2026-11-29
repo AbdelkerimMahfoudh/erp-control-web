@@ -49,8 +49,9 @@ export function useStepUp() {
   const resolver = useRef<((ok: boolean) => void) | null>(null);
 
   /** True once the window is open — at once when it already is — false when the administrator cancels. */
-  const ask = useCallback((): Promise<boolean> => {
-    if (isOpen()) return Promise.resolve(true);
+  const ask = useCallback((opts?: { fresh?: boolean }): Promise<boolean> => {
+    // `fresh`: a new password and code even inside an open window (changing the password, owner 2026-11-29).
+    if (!opts?.fresh && isOpen()) return Promise.resolve(true);
     setError(null);
     setOpen(true);
     return new Promise((resolve) => {
