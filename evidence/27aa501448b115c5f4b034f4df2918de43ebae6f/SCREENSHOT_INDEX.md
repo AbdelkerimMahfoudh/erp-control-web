@@ -1,6 +1,6 @@
 # Screenshot index
 
-Generated 2026-11-29T05:05:32.007Z from the CI run; JPEG, full page unless noted.
+Generated 2026-11-29T05:12:46.766Z from the CI run; JPEG, full page unless noted.
 
 ## addons (24)
 

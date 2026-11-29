@@ -1,6 +1,6 @@
 # Screenshot index
 
-Generated 2026-11-29T05:07:47.550Z from the CI run; JPEG, full page unless noted.
+Generated 2026-11-29T05:15:01.926Z from the CI run; JPEG, full page unless noted.
 
 ## ar-375 (14)
 

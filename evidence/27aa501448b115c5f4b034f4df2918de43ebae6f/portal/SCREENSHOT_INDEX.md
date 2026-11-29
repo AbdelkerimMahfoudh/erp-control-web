@@ -1,6 +1,6 @@
 # Screenshot index
 
-Generated 2026-11-29T05:08:09.760Z from the CI run; JPEG, full page unless noted.
+Generated 2026-11-29T05:15:23.822Z from the CI run; JPEG, full page unless noted.
 
 ## portal (33)
 

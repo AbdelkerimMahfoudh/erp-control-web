@@ -20,7 +20,7 @@
       "ci": {
         "commitHref": "https://github.com/AbdelkerimMahfoudh/erp-control-web/commit/27aa501448b115c5f4b034f4df2918de43ebae6f",
         "commitHash": "27aa501448b115c5f4b034f4df2918de43ebae6f",
-        "buildHref": "https://github.com/AbdelkerimMahfoudh/erp-control-web/actions/runs/46226633445"
+        "buildHref": "https://github.com/AbdelkerimMahfoudh/erp-control-web/actions/runs/46227117374"
       },
       "gitCommit": {
         "shortHash": "27aa5014",
@@ -37,7 +37,7 @@
           "email": "abdelkerim.mahfoudh@gmail.com",
           "time": 1795927903000
         },
-        "branch": "admin-change-password"
+        "branch": "post-build4"
       },
       "actualWorkers": 4
     },
@@ -51,7 +51,7 @@
           "ci": {
             "commitHref": "https://github.com/AbdelkerimMahfoudh/erp-control-web/commit/27aa501448b115c5f4b034f4df2918de43ebae6f",
             "commitHash": "27aa501448b115c5f4b034f4df2918de43ebae6f",
-            "buildHref": "https://github.com/AbdelkerimMahfoudh/erp-control-web/actions/runs/46226633445"
+            "buildHref": "https://github.com/AbdelkerimMahfoudh/erp-control-web/actions/runs/46227117374"
           },
           "gitCommit": {
             "shortHash": "27aa5014",
@@ -68,7 +68,7 @@
               "email": "abdelkerim.mahfoudh@gmail.com",
               "time": 1795927903000
             },
-            "branch": "admin-change-password"
+            "branch": "post-build4"
           },
           "actualWorkers": 4
         },
@@ -93,7 +93,7 @@
           "ci": {
             "commitHref": "https://github.com/AbdelkerimMahfoudh/erp-control-web/commit/27aa501448b115c5f4b034f4df2918de43ebae6f",
             "commitHash": "27aa501448b115c5f4b034f4df2918de43ebae6f",
-            "buildHref": "https://github.com/AbdelkerimMahfoudh/erp-control-web/actions/runs/46226633445"
+            "buildHref": "https://github.com/AbdelkerimMahfoudh/erp-control-web/actions/runs/46227117374"
           },
           "gitCommit": {
             "shortHash": "27aa5014",
@@ -110,7 +110,7 @@
               "email": "abdelkerim.mahfoudh@gmail.com",
               "time": 1795927903000
             },
-            "branch": "admin-change-password"
+            "branch": "post-build4"
           },
           "actualWorkers": 4
         },
@@ -182,12 +182,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1202,
+                  "duration": 1567,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T05:08:17.584Z",
+                  "startTime": "2026-11-29T05:15:31.858Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -216,12 +216,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 1420,
+                  "duration": 1389,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T05:08:17.553Z",
+                  "startTime": "2026-11-29T05:15:31.786Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -250,12 +250,12 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 1201,
+                  "duration": 1204,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T05:08:17.554Z",
+                  "startTime": "2026-11-29T05:15:31.796Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -284,12 +284,12 @@
                   "workerIndex": 3,
                   "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 1716,
+                  "duration": 1340,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T05:08:17.547Z",
+                  "startTime": "2026-11-29T05:15:31.919Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -318,12 +318,12 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 1363,
+                  "duration": 1216,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T05:08:18.948Z",
+                  "startTime": "2026-11-29T05:15:33.150Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -349,15 +349,15 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 1065,
+                  "duration": 1217,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T05:08:19.003Z",
+                  "startTime": "2026-11-29T05:15:33.310Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -383,15 +383,15 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 1174,
+                  "duration": 1382,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T05:08:19.173Z",
+                  "startTime": "2026-11-29T05:15:33.414Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -417,15 +417,15 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 3,
-                  "parallelIndex": 3,
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1160,
+                  "duration": 1250,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T05:08:19.401Z",
+                  "startTime": "2026-11-29T05:15:33.626Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -451,15 +451,15 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 830,
+                  "duration": 859,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T05:08:20.100Z",
+                  "startTime": "2026-11-29T05:15:34.395Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -485,15 +485,15 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 2,
-                  "parallelIndex": 2,
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 456,
+                  "duration": 537,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T05:08:20.349Z",
+                  "startTime": "2026-11-29T05:15:34.550Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -519,15 +519,15 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 54,
+                  "duration": 43,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-29T05:08:20.370Z",
+                  "startTime": "2026-11-29T05:15:34.819Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -545,8 +545,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-29T05:08:16.602Z",
-    "duration": 4383.612,
+    "startTime": "2026-11-29T05:15:30.869Z",
+    "duration": 4428.759999999999,
     "expected": 11,
     "skipped": 0,
     "unexpected": 0,
