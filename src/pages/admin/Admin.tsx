@@ -37,6 +37,7 @@ import { Promoters } from "./Promoters";
 import { Promoter } from "./Promoter";
 import { RegistrationSources } from "./RegistrationSources";
 import { StepUpIndicator } from "./useStepUp";
+import { Settings } from "./Settings";
 
 type Session =
   | { kind: "checking" }
@@ -129,6 +130,7 @@ export function Admin() {
           <p className="admin-nav-group">{t("admin.navGroup.settings")}</p>
           <NavLink to="/admin/plans">{t("admin.nav.plans")}</NavLink>
           <NavLink to="/admin/audit">{t("admin.nav.audit")}</NavLink>
+          <NavLink to="/admin/settings">{t("admin.nav.settings")}</NavLink>
         </nav>
       </aside>
       <div className="admin-main stack">
@@ -165,6 +167,7 @@ export function Admin() {
           <Route path="promoters" element={<Promoters />} />
           <Route path="promoters/:id" element={<Promoter />} />
           <Route path="sources" element={<RegistrationSources />} />
+          <Route path="settings" element={<Settings />} />
         </Routes>
       </div>
     </div>

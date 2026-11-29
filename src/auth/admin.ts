@@ -54,6 +54,11 @@ export function adminMe(): Promise<AdminIdentity> {
   return request<AdminIdentity>('platform/admin/me', { admin: true });
 }
 
+/** Change the signed-in administrator's own password; the server ends their other sessions (owner, 2026-11-29). */
+export async function adminChangePassword(currentPassword: string, newPassword: string): Promise<void> {
+  await request('platform/admin/password', { method: 'POST', body: { currentPassword, newPassword }, admin: true });
+}
+
 export async function adminSignOut(): Promise<void> {
   await request('platform/admin/sign-out', { method: 'POST', admin: true });
 }
